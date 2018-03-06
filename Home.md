@@ -1,5 +1,7 @@
 # WinRemote Plugin
 
+![](https://github.com/Ghawken/IndigoPlugin-WinRemote/blob/master/WinRemote.indigoPlugin/Contents/Resources/icon.png)
+
 This is a plugin for Indigodomo that aims to create any Windows Computer as a IndigoDomo device.
 To do this we need two way communication back and forward to indigo.  
 This is achieved through running a simple server with this plugin on Indigo and a separate windows tray application to periodically communicate back to the Indigo Server.
