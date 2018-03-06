@@ -71,14 +71,14 @@ This has the following states
 ![](https://image.ibb.co/kjPG3S/Mac_Device_States.png)
 
 
-CPU - Current cpu usage
-ForegroundApp - the Current Application that has focus/is in the Foreground
-MemFree - Memory free
-deviceIsOnline - true/false
-Hostname - Name of the Computer
-IP Address - Current IP Address of the computer
-MACaddress - the MAC address of the Network device communicating with the IndigoServer
-pendingCommands - list of current pending commands (only one at once is supported)
+* CPU - Current cpu usage
+* ForegroundApp - the Current Application that has focus/is in the Foreground
+* MemFree - Memory free
+* deviceIsOnline - true/false
+* Hostname - Name of the Computer
+* IP Address - Current IP Address of the computer
+* MACaddress - the MAC address of the Network device communicating with the IndigoServer
+* pendingCommands - list of current pending commands (only one at once is supported)
 
 _(some of these settings take a few minutes to be calculated, pulled, particularly the MAC address)_
 
@@ -93,7 +93,7 @@ This will Turn-Off the selected computer within 10seconds with a 10 second warni
 Turn-On uses the MacAddress to send a Wake-On-Lan signal to that computer.
 (The computer must be able to response to WOL signals which require sometimes BIOS settings/Windows Network Settings changes)
 
-Other Actions include
+**Other Actions include**
 Send Message - this will pop up and Send Message to the selected Computer(s)
 e.g Windows 8  (Windows 10 is more impressive in my mind)
 ![](https://image.ibb.co/dA2Eq7/Windows_Msg_Win8.png)
