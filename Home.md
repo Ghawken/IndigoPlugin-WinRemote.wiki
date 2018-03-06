@@ -28,13 +28,61 @@ Run Installer for your version of Windows (32bit or 64bit).  If not sure just us
 The Installer also creates a startup entry so app will run on Startup.
 
 Next run the IndigoPlugin Communicator app.
+
 This application requires .Net 4.6 installed to run.
 (standard on Windows 10, separate install on some Windows 8)
-
 If needed it will prompt for download, download, install and run again.  (doesn't need restart)
 
 As the Application is not set up will need a few settings entered.
 Application should open a window for you to enter you Indigo Server details IP address, and the Port you have set within the Indigo Mac Plugin (defaults to 9123)
+eg. 
+IndigoServer IP - 192.168.1.6  -- Enter Yours
+Port - Defaults to 9123
+Should Enter 192.168.1.6:9123
+
+Once enter press the Connect Button.
+Should connect to running WinRemote Indigo Plugin on Indigo Server
+(If any error messages will display below - most likely are failure to connect because of incorrect IP/Ports or firewall based settings.)
+Once connected, choose Debug Log options and click Save
+(this will be the last time you see this window)
+
+Now you should see a little indigo icon in the Windows Taskbar.  
+See here:
+Hover mouse over and you will see connected and the time of last communication.
+
+## Back to Indigo Mac Server
+
+Now on the Mac server within the 'Windows Computers' folder or the main device folder you should see a new 'Windows Computer' Device.
+This has the following states
+
+CPU - Current cpu usage
+ForegroundApp - the Current Application that has focus/is in the Foreground
+MemFree - Memory free
+deviceIsOnline - true/false
+Hostname - Name of the Computer
+IP Address - Current IP Address of the computer
+MACaddress - the MAC address of the Network device communicating with the IndigoServer
+pendingCommands - list of current pending commands (only one at once is supported)
+
+_(some of these settings take a few minutes to be calculated, pulled, particularly the MAC address)_
+
+## Actions
+You will notice there is also a Turn On/Turn Off button control for this new Windows Computer.
+This is also duplicated in a Action Group for Turn-On/Turn-Off
+
+This will Turn-Off the selected computer within 10seconds with a 10 second warning.
+Turn-On uses the MacAddress to send a Wake-On-Lan signal to that computer.
+(The computer must be able to response to WOL signals which require sometimes BIOS settings/Windows Network Settings changes)
+
+Other Actions include
+Send Message - this will pop up and Send Message to the selected Computer(s)
+
+The message and the commands (with exception of Turn-On) will be sent at next communication (every 60 seconds)
+
+
+
+
+
 
 
 
