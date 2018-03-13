@@ -113,21 +113,55 @@ _(some of these settings take a few minutes to be calculated, pulled, particular
 
 ![](https://image.ibb.co/b8Xmcn/Action_States.png)
 
+### Turn On/Turn Off/Restart
+
 You will notice there is also a Turn On/Turn Off button control for this new Windows Computer.
 This is also duplicated in a Action Group for Turn-On/Turn-Off
 
 This will Turn-Off the selected computer within 10seconds with a 10 second warning.
+
 Turn-On uses the MacAddress to send a Wake-On-Lan signal to that computer.
 (The computer must be able to response to WOL signals which require sometimes BIOS settings/Windows Network Settings changes)
 
 **Other Actions include**
-Send Message - this will pop up and Send Message to the selected Computer(s)
-e.g Windows 8  (Windows 10 is more impressive in my mind)
+### Send Message 
+this will pop up and Send Message to the selected Computer(s)
+
+e.g 
+Windows 8  
+
 ![](https://image.ibb.co/dA2Eq7/Windows_Msg_Win8.png)
+Windows 10
+
+![](https://image.ibb.co/mXyok7/Windows10_Message.png)
+
+### Lock Computer
+
+Return the Computer to the log in screen - leaving user logged in
+
+### Run Process
+
+This can run any process on the Windows PC that the logged in User has access to. e.g. Notepad, chrome, etc.
+Select Action Group, Select Computer (can send same command to multiple computers), then enter the process itself. (this will need path if doesn't run without path in cmd.exe)
+Then enter any arguments if any required for the process.
+
+eg. Run Windows Defender Scan
+
+![](https://image.ibb.co/eOhJA7/Process_Defender_Scan.png)
+
+eg. Check for Windows Updates
+![](https://image.ibb.co/fGxkq7/Process_Update_Windows.png)
+
+eg. Run CCCleaner in automatic mode
+![](https://image.ibb.co/e5EciS/Run_Process.png)
+
+
+If there is any security concern about this - it does allow Indigo to run any process on that PC (that the user has access to) 
+This can be completely disabled within the Main Window. With Checking the Disable Process Commands Checkbox (this will not disable other set commands) (If someone has access to your network, this specific port even inside or outside, and can run the commands I believe you have bigger problems - but none-the-less this option is here)
+
+![](https://image.ibb.co/cGcoOS/PCWindow.png)
 
 The message and the commands (with exception of Turn-On) will be sent at the next communication (every 60 seconds)
-
-Coming soon.....
 
 
 
