@@ -37,10 +37,16 @@ Once the WinRemote plugin is installed on the Mac.  Enable it if not enabled.
 
 Ideally create a Devices Directory in Indigo Server Called "Windows Computers"
 
+**The Plugin Will Create these Devices as seen for you**
+
 When new Windows Computer devices are created they will be placed here.  
 Once created, they can be moved/renamed etc as needed and will not be recreated unless deleted.
 
 The devices are only created either at startup of the IndigoPlugin Communicator app, or when the connect button is pressed.  So if you need to recreate a Indigo Device just re-press connect on the PC Indigo Communicator app.
+
+**Plugin Config**
+![](https://image.ibb.co/dZMvq7/Plugin_Config.png)
+
 
 ## On Windows Computer
 
@@ -108,6 +114,13 @@ This has the following states
 * upTime - time the system has been running for measured in hours
 
 _(some of these settings take a few minutes to be calculated, pulled, particularly the MAC address)_
+
+## Device Settings
+
+There is only one setting which is as below.  If this is checked the Computer will ignore any Turn-Off Commands sent to it.  This is to avoid accidently turning off.
+
+![](https://image.ibb.co/mdtx3S/Device_Settings.png)
+
 
 ## Actions
 
