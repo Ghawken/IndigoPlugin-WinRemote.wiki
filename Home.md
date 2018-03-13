@@ -2,7 +2,11 @@
 
 ![](https://github.com/Ghawken/IndigoPlugin-WinRemote/blob/master/WinRemote.indigoPlugin/Contents/Resources/icon.png)
 
-This is a plugin for Indigodomo that aims to create any Windows Computer as a IndigoDomo device.  This enable status updates within Indigo, the plugin also displays what is the foreground Application on the Windows Computer, CPU, Memory Free etc.  It also enables Turn Off/Turn On (using WakeonLan) commands as well as custom commands to be sent.
+This is a plugin for Indigodomo that aims to create any Windows Computer as a IndigoDomo device.  
+
+This enable status updates within Indigo, the plugin also displays what is the foreground Application on the Windows Computer, CPU, Memory Free etc.  
+
+It also enables Turn Off/Turn On (using WakeonLan) commands as well as custom commands to be sent.
 
 To do this we need two way communication back and forward to indigo.  
 
@@ -117,7 +121,7 @@ _(some of these settings take a few minutes to be calculated, pulled, particular
 
 ## Device Settings
 
-There is only one setting which is as below.  If this is checked the Computer will ignore any Turn-Off Commands sent to it.  This is to avoid accidently turning off.
+There is only one setting which is as below.  If this is checked the Computer will ignore any Turn-Off Commands sent to it.  This is to avoid accidentally turning off.
 
 ![](https://image.ibb.co/mdtx3S/Device_Settings.png)
 
